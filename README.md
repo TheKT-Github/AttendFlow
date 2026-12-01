@@ -266,8 +266,3 @@ cd backend
 5. `test_leave_pre_validation_valid`: Verifies correct working day calculation (excluding weekends and holidays).
 6. `test_leave_pre_validation_overlapping_detected`: Enforces policy protection against duplicate date applications.
 7. `test_manager_pending_approvals_and_action`: Confirms approval pipeline and staffing impact calculations.
-
----
-
-## 📄 License
-This project is open-source and created for educational, portfolio, and technical interview demonstration purposes.
